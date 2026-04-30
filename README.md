@@ -95,24 +95,47 @@ php artisan serve
 
 ---
 
-# Info Login
-
-=====================================================
-✅ INSTALASI BERHASIL!"
-=====================================================
-
-Jalankan server:"
-php artisan serve"
-
-URL Website : http://localhost:8000"
-URL Admin CMS: http://localhost:8000/admin/login"
-
-Login Admin:"
-Email : admin@admin.co.id"
-Password: password"
-
-# ⚠️ Segera ganti password default setelah login!"
+# 🚀 Instalasi Berhasil
 
 ---
+
+## ✅ Status
+
+Aplikasi berhasil diinstal dan siap digunakan.
+
+---
+
+## ▶️ Menjalankan Server
+
+```bash
+php artisan serve
+```
+
+---
+
+## 🌐 Akses Aplikasi
+
+| Halaman     | URL                                    |
+|-------------|----------------------------------------|
+| Website     | http://localhost:8000                  |
+| Admin CMS   | http://localhost:8000/admin/login      |
+
+---
+
+## 🔐 Kredensial Login Admin
+
+| Field    | Value              |
+|----------|--------------------|
+| Email    | admin@admin.co.id  |
+| Password | `password`         |
+
+---
+
+## ⚠️ Peringatan
+
+> **Segera ganti password default setelah login pertama kali!**
+
+---
+
 
 _Dikembangkan dengan Laravel 12 & Bootstrap 5_

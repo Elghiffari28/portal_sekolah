@@ -7,8 +7,7 @@
         <div class="swiper-wrapper">
             @forelse($banners as $banner)
                 <div class="swiper-slide">
-                    <img src="{{ asset('storage/banners/' . $banner->image) }}" alt="{{ $banner->title }}"
-                        onerror="this.src='https://placehold.co/1400x500?text=Sekolah+Adiva'">
+                    <img src="{{ asset('storage/banners/' . $banner->image) }}" alt="{{ $banner->title }}">
                     <div class="hero-caption">
                         <h2>{{ $banner->title ?? '' }}</h2>
                         @if ($banner->link)
@@ -18,7 +17,7 @@
                 </div>
             @empty
                 <div class="swiper-slide">
-                    <img src="https://placehold.co/1400x500?text=Sekolah+Adiva" alt="Banner">
+                    <img src="https://placehold.co/1400x500?text=Portal+Sekolah" alt="Banner">
                     <div class="hero-caption">
                         <h2>{{ setting('site_name') }}</h2>
                         <a href="{{ route('ppdb') }}" class="btn btn-sm">SELENGKAPNYA</a>
